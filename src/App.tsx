@@ -49,7 +49,6 @@ export default function App() {
       localStorage.setItem('lr_seen', JSON.stringify([...next]));
       return next;
     });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
   const handleChangeAnswer = (field: EModulFieldKey, value: string) => {
