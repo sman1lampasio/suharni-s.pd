@@ -1,0 +1,6 @@
+{
+  "name": "E-Modul Laju Reaksi — Apps Script & Google Sheets",
+  "description": "Aplikasi web interaktif E-Modul Laju Reaksi (PjBL–STEM & Scaffolding) dengan integrasi langsung Google Sheets serta generator Google Apps Script Web App.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
