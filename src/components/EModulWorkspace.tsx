@@ -6,6 +6,7 @@ import {
   CheckCircle2,
   ChevronRight,
   Download,
+  FlaskConical,
   Printer,
 } from 'lucide-react';
 import type {
@@ -20,6 +21,7 @@ import {
   QUIZ_QUESTIONS,
   countCompletedFields,
 } from '../lib/emodulData';
+import { ReactionSimulation } from './ReactionSimulation';
 
 interface EModulWorkspaceProps {
   activePage: EModulPageId;
@@ -135,6 +137,10 @@ export const EModulWorkspace: React.FC<EModulWorkspaceProps> = ({
                         alt=""
                         className="h-7 w-7 shrink-0 rounded-md border border-[#e3eef5] bg-[#f8fbfd] object-contain p-0.5"
                       />
+                    ) : page.id === 'simulasi' ? (
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[#e3eef5] bg-[#f8fbfd] text-[#087f77]">
+                        <FlaskConical className="h-4 w-4" />
+                      </span>
                     ) : (
                       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[#e3eef5] bg-[#f8fbfd] font-mono text-xs font-semibold text-[#087f77]">
                         {idx + 1}
@@ -1062,6 +1068,8 @@ export const EModulWorkspace: React.FC<EModulWorkspaceProps> = ({
                 </p>
               </div>
             )}
+
+            {activePage === 'simulasi' && <ReactionSimulation />}
 
             {/* Bottom Prev / Next Stage Navigation */}
             <div className="no-print mt-8 flex items-center justify-between border-t border-[#e7eff4] pt-5">

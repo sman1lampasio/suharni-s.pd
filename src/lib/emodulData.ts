@@ -25,6 +25,7 @@ export const EMODUL_PAGES: EModulPageMeta[] = [
   { id: 'fase6', title: 'PjBL 6 · Refleksi', eyebrow: 'PjBL tahap 6 / STEM terpadu' },
   { id: 'evaluasi', title: 'Latihan formatif', eyebrow: 'Asesmen pembelajaran' },
   { id: 'penutup', title: 'Glosarium & referensi', eyebrow: 'Penutup' },
+  { id: 'simulasi', title: 'Simulasi', eyebrow: 'Laboratorium virtual' },
 ];
 
 export const EMPTY_ANSWERS: EModulAnswers = {
