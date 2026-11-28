@@ -10,7 +10,7 @@ import type {
 } from '../types/emodul';
 
 export const ATTACHED_HTML_URL =
-  '/assets/aistudio/E-Modul_Laju_Reaksi_PjBL_STEM_Scaffolding_Icons_0b5326c3.html';
+  `${import.meta.env.BASE_URL}assets/aistudio/E-Modul_Laju_Reaksi_PjBL_STEM_Scaffolding_Icons_0b5326c3.html`;
 
 export const EMODUL_PAGES: EModulPageMeta[] = [
   { id: 'awal', title: 'Beranda & petunjuk', eyebrow: 'Mulai belajar' },
