@@ -11,7 +11,8 @@ export type EModulPageId =
   | 'fase6'
   | 'evaluasi'
   | 'penutup'
-  | 'simulasi';
+  | 'simulasi'
+  | 'vidio';
 
 export type EModulFieldKey =
   | 'concept'

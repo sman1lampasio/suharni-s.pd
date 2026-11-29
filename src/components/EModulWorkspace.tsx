@@ -6,8 +6,10 @@ import {
   CheckCircle2,
   ChevronRight,
   Download,
+  ExternalLink,
   FlaskConical,
   Printer,
+  Video,
 } from 'lucide-react';
 import type {
   EModulAnswers,
@@ -140,6 +142,10 @@ export const EModulWorkspace: React.FC<EModulWorkspaceProps> = ({
                     ) : page.id === 'simulasi' ? (
                       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[#e3eef5] bg-[#f8fbfd] text-[#087f77]">
                         <FlaskConical className="h-4 w-4" />
+                      </span>
+                    ) : page.id === 'vidio' ? (
+                      <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[#e3eef5] bg-[#f8fbfd] text-[#087f77]">
+                        <Video className="h-4 w-4" />
                       </span>
                     ) : (
                       <span className="flex h-7 w-7 shrink-0 items-center justify-center rounded-md border border-[#e3eef5] bg-[#f8fbfd] font-mono text-xs font-semibold text-[#087f77]">
@@ -1070,6 +1076,48 @@ export const EModulWorkspace: React.FC<EModulWorkspaceProps> = ({
             )}
 
             {activePage === 'simulasi' && <ReactionSimulation />}
+
+            {activePage === 'vidio' && (
+              <div className="space-y-5">
+                <div className="text-xs font-bold uppercase tracking-[0.16em] text-[#087f77]">
+                  Media pembelajaran
+                </div>
+                <h2 className="font-display text-2xl font-bold text-[#132d4e] sm:text-3xl">
+                  Vidio Pembelajaran Laju Reaksi
+                </h2>
+                <p className="text-sm leading-relaxed text-[#3e5871]">
+                  Simak penjelasan vidio berikut untuk memperkuat pemahaman konsep laju reaksi sebelum atau sesudah melakukan percobaan proyek.
+                </p>
+
+                <div className="overflow-hidden rounded-xl border border-[#dbe6ee] bg-black shadow-xs">
+                  <div className="relative aspect-video w-full">
+                    <iframe
+                      src="https://www.youtube.com/embed/K9j-A37ZwlU?rel=0"
+                      title="Vidio Pembelajaran Laju Reaksi"
+                      className="absolute inset-0 h-full w-full border-0"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      referrerPolicy="strict-origin-when-cross-origin"
+                      allowFullScreen
+                    />
+                  </div>
+                </div>
+
+                <div className="flex flex-wrap items-center justify-between gap-3 rounded-xl border border-[#dbe6ee] bg-[#f8fbfd] px-4 py-3 text-sm">
+                  <span className="text-[#3e5871]">
+                    Jika pemutar tidak tampil, buka langsung melalui tautan YouTube:
+                  </span>
+                  <a
+                    href="https://www.youtube.com/watch?v=K9j-A37ZwlU&utm_source=chatgpt.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-[#087f77] px-3.5 py-2 text-xs font-bold text-white hover:bg-[#066963]"
+                  >
+                    Tonton di YouTube
+                    <ExternalLink className="h-3.5 w-3.5" />
+                  </a>
+                </div>
+              </div>
+            )}
 
             {/* Bottom Prev / Next Stage Navigation */}
             <div className="no-print mt-8 flex items-center justify-between border-t border-[#e7eff4] pt-5">

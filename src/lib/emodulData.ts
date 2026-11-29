@@ -26,6 +26,7 @@ export const EMODUL_PAGES: EModulPageMeta[] = [
   { id: 'evaluasi', title: 'Latihan formatif', eyebrow: 'Asesmen pembelajaran' },
   { id: 'penutup', title: 'Glosarium & referensi', eyebrow: 'Penutup' },
   { id: 'simulasi', title: 'Simulasi', eyebrow: 'Laboratorium virtual' },
+  { id: 'vidio', title: 'Vidio', eyebrow: 'Media pembelajaran' },
 ];
 
 export const EMPTY_ANSWERS: EModulAnswers = {
