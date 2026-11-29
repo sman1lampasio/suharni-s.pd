@@ -121,7 +121,22 @@ export const EModulWorkspace: React.FC<EModulWorkspaceProps> = ({
               {EMODUL_PAGES.map((page, idx) => {
                 const isActive = page.id === activePage;
                 const isSeen = seenPages.has(page.id);
-                const iconUrl = stageIcons[idx];
+                const iconIndexMap: Partial<Record<EModulPageId, number>> = {
+                  awal: 0,
+                  tujuan: 1,
+                  materi: 2,
+                  proyek: 3,
+                  fase1: 4,
+                  fase2: 5,
+                  fase3: 6,
+                  fase4: 7,
+                  fase5: 8,
+                  fase6: 9,
+                  evaluasi: 10,
+                  penutup: 11,
+                };
+                const origIdx = iconIndexMap[page.id];
+                const iconUrl = origIdx !== undefined ? stageIcons[origIdx] : undefined;
                 return (
                   <button
                     key={page.id}

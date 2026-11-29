@@ -16,6 +16,8 @@ export const EMODUL_PAGES: EModulPageMeta[] = [
   { id: 'awal', title: 'Beranda & petunjuk', eyebrow: 'Mulai belajar' },
   { id: 'tujuan', title: 'Tujuan & peta belajar', eyebrow: 'Orientasi' },
   { id: 'materi', title: 'Materi inti laju reaksi', eyebrow: 'Bekal konsep' },
+  { id: 'vidio', title: 'Vidio', eyebrow: 'Media pembelajaran' },
+  { id: 'simulasi', title: 'Simulasi', eyebrow: 'Laboratorium virtual' },
   { id: 'proyek', title: 'Tantangan proyek', eyebrow: 'Tantangan autentik' },
   { id: 'fase1', title: 'PjBL 1 · Pertanyaan', eyebrow: 'PjBL tahap 1 / Science' },
   { id: 'fase2', title: 'PjBL 2 · Rancangan', eyebrow: 'PjBL tahap 2 / Engineering' },
@@ -25,8 +27,6 @@ export const EMODUL_PAGES: EModulPageMeta[] = [
   { id: 'fase6', title: 'PjBL 6 · Refleksi', eyebrow: 'PjBL tahap 6 / STEM terpadu' },
   { id: 'evaluasi', title: 'Latihan formatif', eyebrow: 'Asesmen pembelajaran' },
   { id: 'penutup', title: 'Glosarium & referensi', eyebrow: 'Penutup' },
-  { id: 'simulasi', title: 'Simulasi', eyebrow: 'Laboratorium virtual' },
-  { id: 'vidio', title: 'Vidio', eyebrow: 'Media pembelajaran' },
 ];
 
 export const EMPTY_ANSWERS: EModulAnswers = {
